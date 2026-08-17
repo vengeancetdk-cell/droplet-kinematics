@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.MP4
+*.mp4
+*.MOV
+*.mov
+docs/slides-02.png
